@@ -7,7 +7,7 @@
         </intent>
     </queries>
     <application
-        android:label="App Library v71"
+        android:label="Horizon Library"
         android:theme="@android:style/Theme.Material.NoActionBar">
         <meta-data android:name="com.oculus.supportedDevices" android:value="all" />
         <activity android:name=".MainActivity" android:exported="true">

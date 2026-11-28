@@ -1,4 +1,4 @@
-# Quest App Library Launcher (v71-style)
+# Horizon Library (Quest app launcher)
 A 2D Android app that shows your installed apps in a Quest-style grid with search, tabs and a dock.
 It is NOT Horizon OS v71 - just a lookalike app running on your current OS.
 
@@ -12,5 +12,5 @@ It is NOT Horizon OS v71 - just a lookalike app running on your current OS.
 ## Build without installing anything (GitHub)
 1. Create a free GitHub repo and upload everything in this folder (keep the .github folder).
 2. Open the repo's Actions tab > "Build APK" > wait for the green check.
-3. Open the run, download the "QuestLauncher-apk" artifact. Unzip it to get app-debug.apk.
+3. Open the run, download the "HorizonLibrary-apk" artifact. Unzip it to get app-debug.apk.
 4. Sideload it with SideQuest or `adb install app-debug.apk`.
